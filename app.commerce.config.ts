@@ -64,7 +64,8 @@ export default defineConfig({
       },
     ],
   },
-  installation: {
+  /* commented out as we are not building any custom install steps
+    installation: {
     customInstallationSteps: [
       {
         description: "Use case description for the step.",
@@ -72,7 +73,7 @@ export default defineConfig({
         script: "./path/to/script.js",
       },
     ],
-  },
+  }, */
   webhooks: [
     {
       category: "modification",

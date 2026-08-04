@@ -71,15 +71,6 @@
       }
     ]
   },
-  "installation": {
-    "customInstallationSteps": [
-      {
-        "description": "Use case description for the step.",
-        "name": "sample-step",
-        "script": "./path/to/script.js"
-      }
-    ]
-  },
   "metadata": {
     "description": "A custom Adobe Commerce application. Fill description for your app.",
     "displayName": "July Appbldr Extension",
