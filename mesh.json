@@ -1,5 +1,22 @@
 {
   "meshConfig": {
+    "responseConfig": {
+      "CORS": {
+        "maxAge": 60480,
+        "methods": [
+          "GET",
+          "POST",
+          "PUT",
+          "HEAD",
+          "OPTIONS"
+        ],
+        "origin": [
+          "http://localhost:3000",
+          "https://main--accs-edstraining-test3--adobepls.aem.page",
+          "https://main--accs-edstraining-test3--adobepls.aem.live"
+        ]
+      }
+    },
     "sources": [
       {
         "name": "Commerce",
